@@ -147,7 +147,7 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 ## 🛠️ Stack Principal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,postgres,supabase,docker,git,github,githubactions,vercel,postman,vitest&perline=8" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,postgres,supabase,redis,strapi,html,css,javascript,render,docker,git,github,githubactions,vercel,postman,vitest&perline=8" alt="Tech stack" />
 </div>
 
 <br />
