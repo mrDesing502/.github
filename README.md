@@ -22,7 +22,7 @@ Desarrollador Fullstack centrado en construir aplicaciones web dinámicas, integ
 ## Stack visual
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,nodejs,express,python,postgres,mongodb,mysql,supabase,docker,git,github,githubactions,postman,vitest,figma,vscode,n8n,notion&perline=8" alt="Stack principal" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,nodejs,express,python,postgres,mongodb,mysql,supabase,docker,git,github,postman,vitest,figma,vscode,n8n,notion&perline=8" alt="Stack principal" />
 </div>
 
 ## Tecnologias por area
