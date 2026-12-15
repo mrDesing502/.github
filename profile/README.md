@@ -207,6 +207,12 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 <div align="center">
 
+<img src="./contribuciones.svg" alt="Commits de mrDesing502 en el último año" width="100%" />
+
+<sub>Commits en todos los repositorios de la organización · se actualiza cada día</sub>
+
+<br/><br/>
+
 | Repositorio | Lenguaje | Último commit | Tamaño |
 | :--- | :--- | :--- | :--- |
 | [syncpulse_backend](https://github.com/mrDesing502/syncpulse_backend) | ![lang](https://img.shields.io/github/languages/top/mrDesing502/syncpulse_backend?style=flat-square) | ![commit](https://img.shields.io/github/last-commit/mrDesing502/syncpulse_backend?style=flat-square) | ![size](https://img.shields.io/github/repo-size/mrDesing502/syncpulse_backend?style=flat-square) |

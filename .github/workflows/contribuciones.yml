@@ -1,0 +1,40 @@
+name: Contribuciones de la organización
+
+on:
+  schedule:
+    - cron: "0 7 * * *" # 01:00 en Guatemala
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/contribuciones.py", ".github/workflows/contribuciones.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribuciones
+  cancel-in-progress: true
+
+jobs:
+  grafica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar SVG
+        env:
+          ORG: ${{ github.repository_owner }}
+          # ORG_TOKEN (opcional) permite contar también los repos privados.
+          GH_TOKEN: ${{ secrets.ORG_TOKEN || github.token }}
+        run: python scripts/contribuciones.py profile/contribuciones.svg
+
+      - name: Guardar si cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/contribuciones.svg
+          git diff --cached --quiet || (git commit -m "chore(profile): actualizar gráfica de contribuciones" && git push)
