@@ -1,14 +1,26 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Jos%C3%A9%20Rodr%C3%ADguez&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Desarrollador%20Junior%20Fullstack&descAlignY=58&descSize=18" alt="José Rodríguez - Desarrollador Junior Fullstack" width="100%" />
+</div>
 
-# José Guillermo Rodríguez Samcam
+<br />
 
-### Desarrollador Junior Fullstack | Guatemala
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=0891B2&center=true&vCenter=true&width=900&lines=Fullstack+con+TypeScript+React+y+Node.js;APIs+REST+con+Express+y+PostgreSQL;Apps+offline-first+y+PWA;Codigo+limpio+probado+y+documentado)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-guillermo-rodriguez-samcam-b161481a6/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joguisam-gt)
-[![Portfolio](https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/mrDesing502)
-
+<div align="center">
+  <a href="https://github.com/mrDesing502">
+    <img src="https://img.shields.io/badge/mrDesing502-Organizaci%C3%B3n-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="mrDesing502" />
+  </a>
+  <a href="https://syncpulse-frontend.vercel.app">
+    <img src="https://img.shields.io/badge/SyncPulse-Check--in%20offline-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="SyncPulse" />
+  </a>
+  <a href="https://mrdesing502.github.io/gestia-demo/">
+    <img src="https://img.shields.io/badge/Gestia-Demo-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Gestia Demo" />
+  </a>
+  <a href="https://www.linkedin.com/in/jose-guillermo-rodriguez-samcam-b161481a6/">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Joguisam-gt?tab=repositories">
+    <img src="https://img.shields.io/badge/Open%20Source-Active-22c55e?style=for-the-badge&logo=github&logoColor=white" alt="Open Source" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Joguisam-gt&style=for-the-badge&color=0891b2&label=VISITAS" alt="Profile views" />
 </div>
 
 ---
