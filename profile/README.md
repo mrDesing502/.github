@@ -39,7 +39,7 @@
 
 ---
 
-## ⚡ Proyecto Insignia: Gestia
+## Proyecto Insignia: Gestia
 
 <p align="center">
   <strong>Aplicación web de gestión para cualquier negocio.</strong><br />
@@ -58,7 +58,7 @@
 <br />
 
 <details open>
-<summary><strong>🔍 Módulos de Gestia (clic para contraer/expandir)</strong></summary>
+<summary><strong>Módulos de Gestia (clic para contraer/expandir)</strong></summary>
 <br />
 
 | Área | Módulo | Qué resuelve | Stack & Tags |
@@ -87,9 +87,9 @@
 
 ---
 
-## 🏛️ Proyectos Públicos
+## Proyectos Públicos
 
-### 🚀 SyncPulse · Check-in offline-first para eventos
+### SyncPulse · Check-in offline-first para eventos
 
 Sistema de control de acceso para congresos y carreras. En la hora pico la red colapsa y las puertas dejan de validar boletos: con SyncPulse cada puerta valida el QR firmado y registra el acceso **sin conexión**, y luego sincroniza por lotes con la API.
 
@@ -105,7 +105,7 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 <br />
 
-### 🏢 Gestia Demo
+### Gestia Demo
 
 | Repositorio | Tipo de solución | Aspectos clave |
 | :--- | :--- | :--- |
@@ -113,29 +113,29 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 ---
 
-## 💼 Qué Hacemos
+## Qué Hacemos
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💻 Desarrollo Web & APIs</h3>
+      <h3>Desarrollo Web & APIs</h3>
       <p>Frontends y backends tipados con TypeScript: APIs REST con Express, validación y contratos compartidos con Zod, e interfaces accesibles con React y Tailwind.</p>
       <sub><strong>Stack:</strong> React, TypeScript, Node.js, Express, Zod, Tailwind CSS</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>📱 PWA & Offline-First</h3>
+      <h3>PWA & Offline-First</h3>
       <p>Aplicaciones que siguen funcionando sin red: service worker propio, almacenamiento en IndexedDB, lectura de QR con la cámara y sincronización por lotes al volver la conexión.</p>
       <sub><strong>Stack:</strong> PWA, Service Worker, IndexedDB (Dexie), ZXing</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗄️ Datos & Infraestructura</h3>
+      <h3>Datos & Infraestructura</h3>
       <p>Bases de datos relacionales con migraciones versionadas, contenedores Docker y despliegues en Vercel y GitHub Pages con integración continua.</p>
       <sub><strong>Stack:</strong> PostgreSQL, Drizzle, Supabase, Docker, GitHub Actions</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ Calidad & Seguridad</h3>
+      <h3>Calidad & Seguridad</h3>
       <p>Pruebas unitarias y de punta a punta, y buenas prácticas de seguridad: tokens revocables, firmas Ed25519, comparaciones en tiempo constante y cabeceras con helmet.</p>
       <sub><strong>Stack:</strong> Vitest, Playwright, Supertest, ESLint, helmet</sub>
     </td>
@@ -144,7 +144,7 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 ---
 
-## 🛠️ Stack Principal
+## Stack Principal
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,postgres,supabase,redis,strapi,html,css,javascript,render,docker,git,github,githubactions,vercel,postman,vitest&perline=8" alt="Tech stack" />
@@ -164,12 +164,12 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 ---
 
-## 🎯 Áreas de Especialización
+## Áreas de Especialización
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🌐 Web & Frontend</h3>
+      <h3>Web & Frontend</h3>
       <ul>
         <li>Interfaces modulares con <strong>React 19</strong> y <strong>TypeScript</strong>.</li>
         <li>Componentes con <strong>Tailwind CSS</strong> y <strong>shadcn/ui</strong> (Radix UI).</li>
@@ -179,7 +179,7 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>⚙️ Backend, Datos & APIs</h3>
+      <h3>Backend, Datos & APIs</h3>
       <ul>
         <li>APIs REST con <strong>Node.js</strong> y <strong>Express 5</strong>.</li>
         <li>Sincronización idempotente y resolución de conflictos.</li>
@@ -189,7 +189,7 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>☁️ DevOps & Calidad</h3>
+      <h3>DevOps & Calidad</h3>
       <ul>
         <li>Bases de datos en contenedores con <strong>Docker</strong>.</li>
         <li>CI con <strong>GitHub Actions</strong>.</li>
@@ -203,7 +203,7 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 ---
 
-## 📊 Estado de los Repositorios
+## Estado de los Repositorios
 
 <div align="center">
 
@@ -223,34 +223,34 @@ Sistema de control de acceso para congresos y carreras. En la hora pico la red c
 
 ---
 
-## ⚙️ Cómo Trabajamos
+## Cómo Trabajamos
 
 ```txt
-[ 🔍 01. Plan ] ──▶ [ 📐 02. Diseño ] ──▶ [ 💻 03. Desarrollo ] ──▶ [ ✅ 04. Pruebas ] ──▶ [ 🔀 05. Pull Request ] ──▶ [ 🚀 06. Despliegue ]
+[ 01. Plan ] ──▶ [ 02. Diseño ] ──▶ [ 03. Desarrollo ] ──▶ [ 04. Pruebas ] ──▶ [ 05. Pull Request ] ──▶ [ 06. Despliegue ]
 ```
 
 <table>
   <tr>
-    <td width="25%"><strong>📐 Código Simple</strong></td>
+    <td width="25%"><strong>Código Simple</strong></td>
     <td>Preferimos soluciones limpias, modulares y mantenibles sobre complejidades innecesarias.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>🚀 De Punta a Punta</strong></td>
+    <td width="25%"><strong>De Punta a Punta</strong></td>
     <td>Conectamos interfaz, API, base de datos, pruebas y despliegue, no solo maquetas aisladas.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>🔀 Flujo con Git</strong></td>
+    <td width="25%"><strong>Flujo con Git</strong></td>
     <td>Una rama por cambio, Pull Requests revisados y CI que valida antes de integrar.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>📝 Documentación</strong></td>
+    <td width="25%"><strong>Documentación</strong></td>
     <td>Cada proyecto con README claro, variables de entorno explicadas y pasos para montarlo.</td>
   </tr>
 </table>
 
 ---
 
-## 📬 Contacto y Colaboración
+## Contacto y Colaboración
 
 <div align="center">
   <a href="https://mrdesing502.github.io/gestia-demo/">
